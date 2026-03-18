@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Domine o ChatGPT | SennaDev</title>
+  <meta
+    name="description"
+    content="Landing page cinematográfica ultra premium em português sobre ChatGPT e inteligência artificial."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===================================================== -->
+  <!-- CURSOR GLOW -->
+  <!-- ===================================================== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ===================================================== -->
+  <!-- EFEITOS DE FUNDO -->
+  <!-- ===================================================== -->
+  <div class="bg-stars"></div>
+  <div class="bg-noise"></div>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <div class="particles" id="particles"></div>
+
+  <!-- ===================================================== -->
+  <!-- HEADER -->
+  <!-- ===================================================== -->
+  <header class="header" id="topo">
+    <div class="container nav">
+      <a href="#inicio" class="logo">IMERSÃO<span> GPT</span></a>
+
+      <nav class="menu" id="menu">
+        <a href="#cronograma">Cronograma</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#inscricao">Inscrição</a>
+        <a href="#final">Final</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================================================== -->
+  <!-- HERO -->
+  <!-- ===================================================== -->
+  <section class="hero section-panel" id="inicio">
+    <div class="hero-bg parallax" data-speed="0.14">
+      <img src="img/hero-bg.jpg" alt="Fundo espacial cinematográfico" />
+    </div>
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <p class="hero-kicker reveal">IMERSÃO ONLINE E GRATUITA</p>
+
+      <h1 class="hero-title reveal">
+        Domine o <span>ChatGPT</span>
+      </h1>
+
+      <p class="hero-text reveal">
+        Descubra como usar inteligência artificial para criar, acelerar processos,
+        ganhar clareza e transformar comunicação em resultado real com uma experiência visual cinematográfica.
+      </p>
+
+      <div class="hero-buttons reveal">
+        <a href="#inscricao" class="btn btn-primary btn-glow">QUERO ME INSCREVER</a>
+        <a href="#sobre" class="btn btn-secondary">Saiba Mais</a>
+      </div>
+
+      <p class="hero-date reveal">
+        DE 14 A 17 DE AGOSTO • TREINAMENTO ONLINE E GRATUITO
+      </p>
+    </div>
+
+    <div class="section-divider"></div>
+  </section>
+
+  <!-- ===================================================== -->
+  <!-- CRONOGRAMA -->
+  <!-- ===================================================== -->
+  <section class="schedule section-panel" id="cronograma">
+    <div class="schedule-bg parallax" data-speed="0.10">
+      <img src="img/cronograma-bg.jpg" alt="Fundo espacial com planeta" />
+    </div>
+
+    <div class="schedule-overlay"></div>
+
+    <div class="container schedule-wrapper">
+      <div class="schedule-header reveal">
+        <p class="section-tag">CRONOGRAMA DO EVENTO</p>
+        <h2>O que você irá aprender?</h2>
+      </div>
+
+      <div class="schedule-cards">
+        <article class="schedule-card reveal">
+          <span class="badge">AULA 1</span>
+          <small>INTRODUÇÃO AO CHAT GPT</small>
+          <h3>14/08, às 19h</h3>
+          <p>Conheça os fundamentos, os limites e as aplicações práticas dessa poderosa ferramenta.</p>
+        </article>
+
+        <article class="schedule-card reveal">
+          <span class="badge">AULA 2</span>
+          <small>CONSTRUÇÃO DE UM CHATBOT</small>
+          <h3>15/08, às 19h</h3>
+          <p>Aprenda como estruturar um chatbot útil, claro e funcional sem cair em soluções rasas.</p>
+        </article>
+
+        <article class="schedule-card reveal">
+          <span class="badge">AULA 3</span>
+          <small>PERSONALIZAÇÃO E TREINAMENTO</small>
+          <h3>16/08, às 19h</h3>
+          <p>Entenda como adaptar respostas, contexto e comportamento para objetivos específicos.</p>
+        </article>
+
+        <article class="schedule-card reveal">
+          <span class="badge">AULA 4</span>
+          <small>INTEGRAÇÃO E IMPLEMENTAÇÃO</small>
+          <h3>17/08, às 19h</h3>
+          <p>Saiba como incorporar o ChatGPT em sites, fluxos e projetos com mais estratégia.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+  </section>
+
+  <!-- ===================================================== -->
+  <!-- SOBRE -->
+  <!-- ===================================================== -->
+  <section class="about section-panel" id="sobre">
+    <div class="container about-grid">
+      <div class="about-image reveal">
+        <img src="img/astronauta.jpg" alt="Astronauta em destaque" />
+      </div>
+
+      <div class="about-content reveal">
+        <p class="section-tag">DESVENDE O PODER DO CHATGPT</p>
+        <h2>Transforme <span class="highlight-curiosidade">curiosidade</span> em domínio</h2>
+
+        <p>
+          Imagine ter nas mãos uma ferramenta capaz de criar diálogos naturais,
+          acelerar ideias, organizar pensamento e abrir caminhos reais no digital.
+        </p>
+
+        <p>
+          O problema é que muita gente usa IA de forma superficial. Parece moderno,
+          mas entrega pouco. Aqui a proposta é aprender com lógica, clareza e aplicação real.
+        </p>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+  </section>
+
+  <!-- ===================================================== -->
+  <!-- CTA -->
+  <!-- ===================================================== -->
+  <section class="cta section-panel" id="inscricao">
+    <div class="container">
+      <div class="cta-box reveal">
+        <p class="cta-text">
+          Desbrave o potencial ilimitado da comunicação impulsionada pela inteligência artificial
+        </p>
+
+        <form class="cta-form" id="formInscricao">
+          <input
+            type="email"
+            id="email"
+            placeholder="Insira seu melhor e-mail"
+            required
+          />
+          <button type="submit" class="btn-glow">ME INSCREVER</button>
+        </form>
+
+        <p class="cta-date">DE 14 A 17 DE AGOSTO • SEMPRE ÀS 19H</p>
+        <p class="form-message" id="formMessage"></p>
+      </div>
+    </div>
+
+    <div class="section-divider"></div>
+  </section>
+
+  <!-- ===================================================== -->
+  <!-- FINAL -->
+  <!-- ===================================================== -->
+  <section class="benefits section-panel" id="final">
+    <div class="benefits-bg parallax" data-speed="0.06">
+      <img src="img/footer-bg.jpg" alt="Planeta Terra visto do espaço" />
+    </div>
+
+    <div class="benefits-overlay"></div>
+
+    <div class="container benefits-content">
+      <div class="reveal">
+        <h2>Alcance o <span>Próximo Nível</span> em Comunicação Digital</h2>
+
+        <p>
+          O mercado está cheio de gente repetindo fórmula. Poucos realmente entendem
+          como usar IA para ganhar velocidade, clareza e vantagem competitiva.
+        </p>
+
+        <p>
+          Com visão prática, direção estratégica e aplicação inteligente, você se posiciona
+          melhor, comunica com mais força e executa com mais consistência.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="final-cta reveal">
+  <a href="#inscricao" class="premium-led-btn">
+    <span class="premium-led-btn__border"></span>
+    <span class="premium-led-btn__glow"></span>
+    <span class="premium-led-btn__text">INSCREVA-SE AGORA</span>
+  </a>
+</div>
+
+  <!-- ===================================================== -->
+  <!-- FOOTER -->
+  <!-- ===================================================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <p>NOME DA EMPRESA DO CLIENTE • CNPJ: XX.XXX.XXX/0001-XX</p>
+      </div>
+
+      <div class="footer-right">
+        <p>POLÍTICA DE PRIVACIDADE • TERMOS DE USO • <strong>@sennadev</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  
+
+  <script src="script.js"></script>
+</body>
+</html>
